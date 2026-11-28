@@ -1,5 +1,5 @@
 {
- "updated": 1795899462,
+ "updated": 1795906482,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -24,6 +24,28 @@
     {
      "sym": "BTC",
      "id": "bitcoin"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
+   "teaser": "Bitcoin faces its steepest USDT liquidity contraction in four years as Ethereum's supply of the stablecoin continues to shrink. Data from CryptoQuant shows that the combined supply of Tether's USDT …",
+   "link": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+   "t": 1795896013,
+   "sources": [
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    },
+    {
+     "sym": "ETH",
+     "id": "ethereum"
     }
    ]
   },
@@ -62,23 +84,6 @@
     {
      "name": "Bitcoin Magazine",
      "link": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack"
-    }
-   ],
-   "coins": []
-  },
-  {
-   "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-   "teaser": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
-   "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-   "t": 1795776687,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "coins": []
