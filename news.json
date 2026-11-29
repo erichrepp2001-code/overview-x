@@ -1,5 +1,5 @@
 {
- "updated": 1795915456,
+ "updated": 1795921170,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -50,6 +50,24 @@
    ]
   },
   {
+   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+   "teaser": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+   "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+   "t": 1795892771,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
    "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
    "teaser": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
    "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
@@ -70,23 +88,6 @@
      "id": "ethereum"
     }
    ]
-  },
-  {
-   "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-   "teaser": "Binance has restored all withdrawals after October's hack, as the U.S. says it has helped freeze, seize or return $2.9 billion of the funds.",
-   "link": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
-   "t": 1795785857,
-   "sources": [
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack"
-    }
-   ],
-   "coins": []
   }
  ]
 }
