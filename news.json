@@ -1,5 +1,5 @@
 {
- "updated": 1795985949,
+ "updated": 1795993058,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -64,24 +64,20 @@
    ]
   },
   {
-   "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-   "teaser": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-   "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-   "t": 1795858371,
+   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+   "teaser": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+   "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+   "t": 1795892771,
    "sources": [
     {
      "name": "CoinDesk",
-     "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
-    },
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+     "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
     }
    ],
    "coins": [
     {
-     "sym": "ETH",
-     "id": "ethereum"
+     "sym": "BTC",
+     "id": "bitcoin"
     }
    ]
   }
