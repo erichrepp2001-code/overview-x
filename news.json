@@ -1,5 +1,5 @@
 {
- "updated": 1796058887,
+ "updated": 1796066295,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -25,6 +25,28 @@
     }
    ],
    "coins": []
+  },
+  {
+   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+   "teaser": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
+   "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+   "t": 1796052316,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
   },
   {
    "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
