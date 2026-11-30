@@ -1,5 +1,5 @@
 {
- "updated": 1796037610,
+ "updated": 1796045595,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,14 +10,18 @@
  ],
  "items": [
   {
-   "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
-   "teaser": "On Binance and Coinbase, the weekday 9 a.m. to noon New York window accounted for about 71% of the net log decline through Nov. 29 UTC. Read the full story on CryptoSlate Understand the crypto …",
-   "link": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/",
-   "t": 1796036452,
+   "title": "Bitcoin on course to close worst month since June 2022",
+   "teaser": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows.",
+   "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+   "t": 1796038200,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+    },
+    {
+     "name": "Decrypt",
+     "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
     }
    ],
    "coins": [
@@ -28,14 +32,18 @@
    ]
   },
   {
-   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
-   "teaser": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
-   "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1796033997,
+   "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+   "teaser": "Your look at what’s coming in the week starting Nov. 30.",
+   "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+   "t": 1796032786,
    "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
+    },
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "coins": [
@@ -46,14 +54,18 @@
    ]
   },
   {
-   "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
-   "teaser": "The new 9 p.m. ET session adds a trading window for investors whose brokers route eligible shares such as BITB to Arca. Read the full story on CryptoSlate Understand the crypto stories that matter …",
-   "link": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/",
-   "t": 1796032239,
+   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+   "teaser": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor …",
+   "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+   "t": 1796019633,
    "sources": [
     {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+    },
+    {
      "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/"
+     "link": "https://cryptoslate.com/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out/"
     }
    ],
    "coins": [
@@ -80,6 +92,23 @@
      "id": "ripple"
     }
    ]
+  },
+  {
+   "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+   "teaser": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
+   "link": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+   "t": 1795987282,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": []
   },
   {
    "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
