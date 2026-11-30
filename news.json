@@ -1,5 +1,5 @@
 {
- "updated": 1795993058,
+ "updated": 1796002242,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,24 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+   "teaser": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+   "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1795993847,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "ETH",
+     "id": "ethereum"
+    }
+   ]
+  },
   {
    "title": "This Bitcoin treasury sold 7.23 BTC and still raised its Bitcoin per share",
    "teaser": "The company canceled 139,200 common shares as its Bitcoin balance fell, with about 84% of its quarter-end holdings pledged or on loan. Read the full story on CryptoSlate Understand the crypto stories …",
@@ -54,24 +72,6 @@
     {
      "name": "CryptoSlate",
      "link": "https://cryptoslate.com/sp-cuts-frances-credit-outlook-what-bitcoin-traders-should-watch-monday/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-   "teaser": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-   "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-   "t": 1795892771,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
     }
    ],
    "coins": [
