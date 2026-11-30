@@ -1,5 +1,5 @@
 {
- "updated": 1796031531,
+ "updated": 1796037610,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,32 +10,50 @@
  ],
  "items": [
   {
-   "title": "A Solana update can cut off one supply feed while servers still look healthy",
-   "teaser": "The new Agave and Jito builds require full RPC for one supply route, so providers and app teams need to check the server behind it. Read the full story on CryptoSlate Understand the crypto stories …",
-   "link": "https://cryptoslate.com/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy/",
-   "t": 1796023206,
+   "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
+   "teaser": "On Binance and Coinbase, the weekday 9 a.m. to noon New York window accounted for about 71% of the net log decline through Nov. 29 UTC. Read the full story on CryptoSlate Understand the crypto …",
+   "link": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/",
+   "t": 1796036452,
    "sources": [
     {
      "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy/"
+     "link": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/"
     }
    ],
    "coins": [
     {
-     "sym": "SOL",
-     "id": "solana"
+     "sym": "BTC",
+     "id": "bitcoin"
     }
    ]
   },
   {
-   "title": "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out",
-   "teaser": "The last deposit arrived about 2 hours and 39 minutes before the outgoing Bitcoin transfer appeared in a block. Read the full story on CryptoSlate Understand the crypto stories that matter and what …",
-   "link": "https://cryptoslate.com/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out/",
-   "t": 1796019633,
+   "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+   "teaser": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
+   "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796033997,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
+   "teaser": "The new 9 p.m. ET session adds a trading window for investors whose brokers route eligible shares such as BITB to Arca. Read the full story on CryptoSlate Understand the crypto stories that matter …",
+   "link": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/",
+   "t": 1796032239,
    "sources": [
     {
      "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out/"
+     "link": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/"
     }
    ],
    "coins": [
