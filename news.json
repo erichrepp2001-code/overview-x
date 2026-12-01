@@ -1,5 +1,5 @@
 {
- "updated": 1796090376,
+ "updated": 1796098413,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,23 +9,6 @@
   "CryptoSlate"
  ],
  "items": [
-  {
-   "title": "U.S. Senate committee advances CFTC nominees to final vote",
-   "teaser": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions.",
-   "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-   "t": 1796080471,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote"
-    },
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148"
-    }
-   ],
-   "coins": []
-  },
   {
    "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
    "teaser": "Later transfers matched 11 groups of failed attempts by destination and amount, leaving the original mint orders unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that …",
@@ -41,6 +24,28 @@
     {
      "sym": "XRP",
      "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+   "teaser": "Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding.",
+   "link": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+   "t": 1796076148,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
     }
    ]
   },
@@ -192,6 +197,10 @@
     {
      "name": "Decrypt",
      "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed"
     }
    ],
    "coins": [
@@ -218,10 +227,6 @@
     {
      "name": "Decrypt",
      "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin"
     }
    ],
    "coins": [
@@ -232,7 +237,7 @@
    ]
   },
   {
-   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+   "title": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
    "teaser": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
    "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
    "t": 1796015606,
