@@ -1,5 +1,5 @@
 {
- "updated": 1796333586,
+ "updated": 1796382197,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,11 +10,99 @@
  ],
  "items": [
   {
-   "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
-   "teaser": "Sky co-founder Rune Christensen resigned from the Sky Frontier Foundation board but will remain an advisor.",
-   "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
+   "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+   "teaser": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
+   "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+   "t": 1796381541,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months"
+    },
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
+   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+   "teaser": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about …",
+   "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+   "t": 1796360035,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "XRP",
+     "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+   "teaser": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and …",
+   "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+   "t": 1796357782,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+    },
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
+   "title": "XRP falls to $0.85 as RippleX engineering chief calls for faster quantum defenses",
+   "teaser": "Ayo Akinyele called for faster account contingency work and signature tests after the NSA urged U.S. national security systems to accelerate their transition. Read the full story on CryptoSlate …",
+   "link": "https://cryptoslate.com/xrp-falls-to-0-85-as-ripplex-engineering-chief-calls-for-faster-quantum-defenses/",
+   "t": 1796345426,
+   "sources": [
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/xrp-falls-to-0-85-as-ripplex-engineering-chief-calls-for-faster-quantum-defenses/"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "XRP",
+     "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+   "teaser": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
+   "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
    "t": 1796307579,
    "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay"
+    },
     {
      "name": "The Block",
      "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690"
@@ -66,6 +154,28 @@
    ]
   },
   {
+   "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+   "teaser": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+   "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796299333,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "Decrypt",
+     "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
    "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
    "teaser": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
@@ -88,26 +198,22 @@
    ]
   },
   {
-   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-   "teaser": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-   "t": 1796276709,
+   "title": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
+   "teaser": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
+   "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "t": 1796292049,
    "sources": [
     {
      "name": "CoinDesk",
-     "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+     "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
     },
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
+     "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks"
+     "link": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures"
     }
    ],
    "coins": [
@@ -116,80 +222,6 @@
      "id": "bitcoin"
     }
    ]
-  },
-  {
-   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-   "teaser": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
-   "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-   "t": 1796274883,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-   "teaser": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk.",
-   "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1796247970,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries"
-    }
-   ],
-   "coins": []
-  },
-  {
-   "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
-   "teaser": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.",
-   "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
-   "t": 1796247740,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "XRP",
-     "id": "ripple"
-    }
-   ]
-  },
-  {
-   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-   "teaser": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.",
-   "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1796207543,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
-    }
-   ],
-   "coins": []
   }
  ]
 }
