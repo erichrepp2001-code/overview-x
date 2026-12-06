@@ -1,5 +1,5 @@
 {
- "updated": 1796563764,
+ "updated": 1796593947,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,61 +10,47 @@
  ],
  "items": [
   {
-   "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
-   "teaser": "Nakamoto doubled its Bitcoin put coverage before the selloff, and Kraken’s daily valuation determines how much the options can help on the loan. Read the full story on CryptoSlate Understand the …",
-   "link": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
-   "t": 1796558747,
+   "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+   "teaser": "Base targets early 2027 for new account signatures, while its standard bridge still relies on proofs and a separate payout on Ethereum. Read the full story on CryptoSlate Understand the crypto …",
+   "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+   "t": 1796591409,
    "sources": [
     {
      "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/"
+     "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/"
     }
    ],
    "coins": [
     {
-     "sym": "BTC",
-     "id": "bitcoin"
+     "sym": "ETH",
+     "id": "ethereum"
     }
    ]
   },
   {
-   "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
-   "teaser": "Both Bitcoin and gold experienced selloffs throughout November, leaving investors in two of Wall Street's flagship commodity funds nursing pretty painful paper losses. By the final trading session of …",
-   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
-   "t": 1796546452,
+   "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+   "teaser": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+   "t": 1796570300,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/"
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+    },
+    {
+     "name": "Decrypt",
+     "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
     }
    ],
    "coins": [
     {
-     "sym": "BTC",
-     "id": "bitcoin"
+     "sym": "ETH",
+     "id": "ethereum"
     }
    ]
   },
   {
-   "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
-   "teaser": "Firelight logged $44.7 million in renewal requests before its December rollover as higher leverage cushioned the price decline’s effect on modeled capacity. Read the full story on CryptoSlate …",
-   "link": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/",
-   "t": 1796513400,
-   "sources": [
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "XRP",
-     "id": "ripple"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
    "teaser": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "t": 1796493360,
@@ -112,34 +98,21 @@
    ]
   },
   {
-   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-   "teaser": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
-   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-   "t": 1796435310,
+   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+   "teaser": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+   "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "t": 1796489196,
    "sources": [
     {
      "name": "The Block",
-     "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+     "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
     },
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan"
-    },
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/trump-media-sent-25-million-to-cover-a-margin-call-on-its-bitcoin-backed-loan-reuters-reports/"
+     "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
+   "coins": []
   }
  ]
 }
