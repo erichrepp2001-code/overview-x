@@ -1,5 +1,5 @@
 {
- "updated": 1796593947,
+ "updated": 1796614224,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,22 +10,21 @@
  ],
  "items": [
   {
-   "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
-   "teaser": "Base targets early 2027 for new account signatures, while its standard bridge still relies on proofs and a separate payout on Ethereum. Read the full story on CryptoSlate Understand the crypto …",
-   "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
-   "t": 1796591409,
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "teaser": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "t": 1796594001,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/"
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "coins": [
-    {
-     "sym": "ETH",
-     "id": "ethereum"
-    }
-   ]
+   "coins": []
   },
   {
    "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
@@ -36,6 +35,10 @@
     {
      "name": "The Block",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "Decrypt",
