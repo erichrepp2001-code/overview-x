@@ -1,5 +1,5 @@
 {
- "updated": 1796706089,
+ "updated": 1796754287,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,76 +10,18 @@
  ],
  "items": [
   {
-   "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
-   "teaser": "Leveraged funds cut both sides of CME’s standard contract and added 3,913 outright shorts in Coinbase’s perpetual-style contract. Read the full story on CryptoSlate Understand the crypto stories that …",
-   "link": "https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/",
-   "t": 1796701848,
-   "sources": [
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "XRP",
-     "id": "ripple"
-    }
-   ]
-  },
-  {
-   "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
-   "teaser": "Buyer-initiated volume stayed below its usual share on Binance’s XRP/USDT pair, while buyers led on Gate in FMchart’s later reading. Read the full story on CryptoSlate Understand the crypto stories …",
-   "link": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/",
-   "t": 1796688627,
-   "sources": [
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "XRP",
-     "id": "ripple"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-   "teaser": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.",
-   "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-   "t": 1796671983,
+   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+   "teaser": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins.",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+   "t": 1796744870,
    "sources": [
     {
      "name": "The Block",
-     "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-   "teaser": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
-   "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-   "t": 1796668652,
-   "sources": [
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+     "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
     },
     {
      "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum"
+     "link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers"
     }
    ],
    "coins": [
@@ -90,26 +32,18 @@
    ]
   },
   {
-   "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-   "teaser": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-   "t": 1796657934,
+   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+   "teaser": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
+   "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796744147,
    "sources": [
     {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105"
-    },
-    {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin"
+     "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger"
+     "link": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
     }
    ],
    "coins": [
@@ -120,47 +54,25 @@
    ]
   },
   {
-   "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-   "teaser": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
-   "t": 1796657016,
+   "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+   "teaser": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular.",
+   "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+   "t": 1796738213,
    "sources": [
     {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment"
+    },
+    {
      "name": "The Block",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum"
+     "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491"
     }
    ],
    "coins": [
     {
      "sym": "BTC",
      "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-   "teaser": "Bitmine bought 8,623 ETH, bringing its treasury to 6.1 million ETH as Tom Lee criticized quantum-related market selling.",
-   "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-   "t": 1796655419,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927"
     },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash"
-    }
-   ],
-   "coins": [
     {
      "sym": "ETH",
      "id": "ethereum"
@@ -168,22 +80,35 @@
    ]
   },
   {
-   "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-   "teaser": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses.",
-   "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-   "t": 1796648983,
+   "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+   "teaser": "Block’s self-custody wallet unit Bitkey said an attacker accessed 8,708 customer emails through third-party shipping provider AfterShip.",
+   "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+   "t": 1796735528,
    "sources": [
     {
      "name": "The Block",
-     "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+     "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker"
+    }
+   ],
+   "coins": []
+  },
+  {
+   "title": "Live updates: Bitcoin trades near $47,000 as quantum upgrade debated, markets brace for Fed rate hike",
+   "teaser": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
+   "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+   "t": 1796733847,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
     },
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat"
+     "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "coins": [
@@ -194,35 +119,52 @@
    ]
   },
   {
-   "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
-   "teaser": "The Bank of England (BoE) and the Financial Conduct Authority (FCA) are preparing for wider adoption of blockchain technology in U.K. wholesale financial markets.",
-   "link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
-   "t": 1796638110,
+   "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
+   "teaser": "Eligible U.S. clients can lend crypto to Galaxy for spot ETP shares. A Galaxy affiliate will advise UBS on digital assets.",
+   "link": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
+   "t": 1796733000,
    "sources": [
     {
      "name": "CoinDesk",
-     "link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears"
+     "link": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps"
     },
     {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266"
     }
    ],
    "coins": []
   },
   {
-   "title": "XRP Ledger tests quantum-safe security without restarting its network",
-   "teaser": "The XRP Ledger Foundation successfully tested new quantum-resistant signatures across its experimental network, changing security keys without interrupting payments. The technology is still being …",
-   "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
-   "t": 1796619728,
+   "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+   "teaser": "Austria’s financial regulator separately barred KuCoin from doing business in the EU. The exchange said it would challenge the decision in court.",
+   "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+   "t": 1796731169,
    "sources": [
     {
      "name": "CoinDesk",
-     "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network"
+     "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "Decrypt",
+     "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report"
+    }
+   ],
+   "coins": []
+  },
+  {
+   "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+   "teaser": "The XRP Ledger Foundation switched its experimental network to Falcon without interrupting payments. Its public keys are 52 times smaller than those used in Saturday's test, though the live …",
+   "link": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+   "t": 1796729983,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days"
     }
    ],
    "coins": [
@@ -233,29 +175,30 @@
    ]
   },
   {
-   "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
-   "teaser": "The voluntary pauses come as the agency weighs sweeping restrictions on AI code-breaking research, according to Reuters.",
-   "link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
-   "t": 1796594001,
+   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+   "teaser": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
+   "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "t": 1796715829,
    "sources": [
     {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
-    },
-    {
      "name": "The Block",
-     "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+     "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
     },
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report"
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin"
     }
    ],
-   "coins": []
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
   }
  ]
 }
