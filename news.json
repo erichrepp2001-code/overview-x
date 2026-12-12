@@ -1,5 +1,5 @@
 {
- "updated": 1797031787,
+ "updated": 1797086864,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -32,6 +32,23 @@
    ]
   },
   {
+   "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
+   "teaser": "Zcash's next upgrade activated on its official test network Friday, allowing developers to prepare payments using quantum-resistant signatures. The change could eventually give holders of more than …",
+   "link": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
+   "t": 1796971969,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet"
+    },
+    {
+     "name": "Decrypt",
+     "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears"
+    }
+   ],
+   "coins": []
+  },
+  {
    "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
    "teaser": "The bank withdrew its Bitcoin Premium Income ETF in a Form AW filing, days after closing a $2.25 billion deal for options-ETF shop NEOS.",
    "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
@@ -60,6 +77,23 @@
      "id": "bitcoin"
     }
    ]
+  },
+  {
+   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+   "teaser": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
+   "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "t": 1796968820,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": []
   },
   {
    "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
@@ -121,7 +155,7 @@
     },
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "Decrypt",
@@ -130,72 +164,6 @@
     {
      "name": "Bitcoin Magazine",
      "link": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-   "teaser": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
-   "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
-   "t": 1796947907,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-   "teaser": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
-   "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1796931963,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-   "teaser": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
-   "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1796929286,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitcoin-may-have-a-6-billion-quantum-blind-spot-hiding-on-another-blockchain/"
     }
    ],
    "coins": [
