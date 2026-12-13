@@ -1,6 +1,7 @@
 {
- "updated": 1797143141,
+ "updated": 1797205652,
  "feeds": [
+  "CoinDesk",
   "The Block",
   "Cointelegraph",
   "Decrypt",
@@ -9,32 +10,36 @@
  ],
  "items": [
   {
-   "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-   "teaser": "Two sessions of withdrawals cut the group’s weekly inflows, and BlackRock’s Friday outflow erased the other funds’ midweek gain. Read the full story on CryptoSlate Understand the crypto stories that …",
-   "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-   "t": 1797117021,
+   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+   "teaser": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+   "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1797203787,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/"
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "coins": [
     {
      "sym": "BTC",
      "id": "bitcoin"
+    },
+    {
+     "sym": "ETH",
+     "id": "ethereum"
     }
    ]
   },
   {
-   "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
-   "teaser": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-   "t": 1797109927,
+   "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+   "teaser": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+   "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+   "t": 1797191359,
    "sources": [
     {
      "name": "The Block",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+     "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
     }
    ],
    "coins": [
@@ -45,14 +50,14 @@
    ]
   },
   {
-   "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
-   "teaser": "Ledger says users who signed many transactions from one address in an affected app should update first, then move those funds to a new account. Read the full story on CryptoSlate Understand the …",
-   "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
-   "t": 1797109811,
+   "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
+   "teaser": "The Dec. 9 merge enables BOLT 12 receiving in standard builds of the updated code, which has yet to appear in a published release. Read the full story on CryptoSlate Understand the crypto stories …",
+   "link": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
+   "t": 1797186658,
    "sources": [
     {
      "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/"
+     "link": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/"
     }
    ],
    "coins": [
@@ -63,20 +68,20 @@
    ]
   },
   {
-   "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-   "teaser": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
-   "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-   "t": 1797091953,
+   "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+   "teaser": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and …",
+   "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+   "t": 1797183131,
    "sources": [
     {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
     }
    ],
    "coins": [
     {
-     "sym": "SOL",
-     "id": "solana"
+     "sym": "BTC",
+     "id": "bitcoin"
     }
    ]
   }
