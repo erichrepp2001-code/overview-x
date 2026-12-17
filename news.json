@@ -1,5 +1,5 @@
 {
- "updated": 1797486689,
+ "updated": 1797512575,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,45 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+   "teaser": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+   "t": 1797499562,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": []
+  },
+  {
+   "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+   "teaser": "Anthropic has hit fresh highs, and the Bank of England surprised by refraining from raising interest rates.",
+   "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+   "t": 1797495455,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
   {
    "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
    "teaser": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
@@ -128,45 +167,6 @@
     }
    ],
    "coins": []
-  },
-  {
-   "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
-   "teaser": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
-   "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-   "t": 1797402894,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
-    }
-   ],
-   "coins": []
-  },
-  {
-   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "teaser": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1797358563,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
   }
  ]
 }
