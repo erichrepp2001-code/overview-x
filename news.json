@@ -1,5 +1,5 @@
 {
- "updated": 1797465872,
+ "updated": 1797486689,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,23 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+   "teaser": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+   "t": 1797448902,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": []
+  },
   {
    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "teaser": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across …",
@@ -142,28 +159,6 @@
     {
      "name": "Decrypt",
      "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-   "teaser": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-   "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1797357812,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/"
     }
    ],
    "coins": [
