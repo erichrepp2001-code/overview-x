@@ -1,5 +1,5 @@
 {
- "updated": 1797441224,
+ "updated": 1797465872,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,40 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+   "teaser": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across …",
+   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+   "t": 1797445169,
+   "sources": [
+    {
+     "name": "Decrypt",
+     "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system"
+    }
+   ],
+   "coins": []
+  },
+  {
+   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+   "teaser": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
+   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1797430561,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029"
+    }
+   ],
+   "coins": []
+  },
   {
    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
    "teaser": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
@@ -79,18 +113,18 @@
    "coins": []
   },
   {
-   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-   "teaser": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
-   "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1797367563,
+   "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+   "teaser": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
+   "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+   "t": 1797402894,
    "sources": [
     {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746"
     },
     {
      "name": "Decrypt",
-     "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+     "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
     }
    ],
    "coins": []
@@ -136,50 +170,6 @@
     {
      "sym": "BTC",
      "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
-   "teaser": "Ledger detailed the randomness flaw affecting certain crypto wallet apps that could allow attackers to recover private keys.",
-   "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
-   "t": 1797343172,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-   "teaser": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
-   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1797313091,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "ETH",
-     "id": "ethereum"
     }
    ]
   }
