@@ -1,5 +1,5 @@
 {
- "updated": 1797620048,
+ "updated": 1797637336,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,23 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+   "teaser": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+   "t": 1797626523,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": []
+  },
   {
    "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
    "teaser": "RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees. Read the full story on CryptoSlate Understand the crypto stories that matter and …",
@@ -24,6 +41,28 @@
     {
      "sym": "XRP",
      "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+   "teaser": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+   "t": 1797602400,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "TAO",
+     "id": "bittensor"
     }
    ]
   },
@@ -176,23 +215,6 @@
      "id": "solana"
     }
    ]
-  },
-  {
-   "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-   "teaser": "Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion.",
-   "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-   "t": 1797512400,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo"
-    }
-   ],
-   "coins": []
   }
  ]
 }
