@@ -1,5 +1,5 @@
 {
- "updated": 1797550683,
+ "updated": 1797571324,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -18,6 +18,10 @@
     {
      "name": "CoinDesk",
      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "Decrypt",
