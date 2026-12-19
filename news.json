@@ -1,5 +1,5 @@
 {
- "updated": 1797699874,
+ "updated": 1797715033,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -52,11 +52,15 @@
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
    "teaser": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-   "t": 1797594030,
+   "t": 1797587659,
    "sources": [
     {
      "name": "The Block",
      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "Decrypt",
@@ -90,54 +94,6 @@
     }
    ],
    "coins": []
-  },
-  {
-   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-   "teaser": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-   "t": 1797572400,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    },
-    {
-     "sym": "ETH",
-     "id": "ethereum"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-   "teaser": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
-   "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-   "t": 1797571856,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
   }
  ]
 }
