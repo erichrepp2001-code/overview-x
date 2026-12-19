@@ -1,5 +1,5 @@
 {
- "updated": 1797637336,
+ "updated": 1797657071,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -187,32 +187,6 @@
     {
      "sym": "ETH",
      "id": "ethereum"
-    }
-   ]
-  },
-  {
-   "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-   "teaser": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-   "t": 1797524897,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "ETH",
-     "id": "ethereum"
-    },
-    {
-     "sym": "SOL",
-     "id": "solana"
     }
    ]
   }
