@@ -1,5 +1,5 @@
 {
- "updated": 1797797072,
+ "updated": 1797809631,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -64,22 +64,21 @@
    ]
   },
   {
-   "title": "How the fight against financial crime is helping criminals",
-   "teaser": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
-   "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1797775200,
+   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+   "teaser": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+   "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+   "t": 1797778430,
    "sources": [
     {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+    },
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
     }
    ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
+   "coins": []
   }
  ]
 }
