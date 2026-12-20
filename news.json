@@ -1,5 +1,5 @@
 {
- "updated": 1797728283,
+ "updated": 1797754189,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -46,6 +46,24 @@
    ]
   },
   {
+   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+   "teaser": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and …",
+   "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+   "t": 1797705004,
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
    "teaser": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
    "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
@@ -61,28 +79,6 @@
     }
    ],
    "coins": []
-  },
-  {
-   "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-   "teaser": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-   "t": 1797602400,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "TAO",
-     "id": "bittensor"
-    }
-   ]
   }
  ]
 }
