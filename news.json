@@ -1,5 +1,5 @@
 {
- "updated": 1797894024,
+ "updated": 1797921806,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -83,28 +83,6 @@
    ]
   },
   {
-   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "teaser": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
-   "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1797859687,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
    "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
    "teaser": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
    "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
@@ -122,18 +100,18 @@
    "coins": []
   },
   {
-   "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-   "teaser": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
-   "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-   "t": 1797812522,
+   "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+   "teaser": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+   "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+   "t": 1797849429,
    "sources": [
     {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
+     "name": "Decrypt",
+     "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation"
     },
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/"
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin"
     }
    ],
    "coins": [
@@ -142,6 +120,23 @@
      "id": "bitcoin"
     }
    ]
+  },
+  {
+   "title": "US Senate confirms four new SEC, CFTC commissioners",
+   "teaser": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+   "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1797849131,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "Decrypt",
+     "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote"
+    }
+   ],
+   "coins": []
   },
   {
    "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
@@ -166,29 +161,26 @@
    ]
   },
   {
-   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-   "teaser": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
-   "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-   "t": 1797778430,
+   "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+   "teaser": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's …",
+   "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+   "t": 1797801190,
    "sources": [
     {
      "name": "CoinDesk",
-     "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+     "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
     },
     {
      "name": "The Block",
-     "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote"
+     "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
     }
    ],
-   "coins": []
+   "coins": [
+    {
+     "sym": "ETH",
+     "id": "ethereum"
+    }
+   ]
   }
  ]
 }
