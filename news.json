@@ -1,5 +1,5 @@
 {
- "updated": 1798102273,
+ "updated": 1798132566,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,14 +10,36 @@
  ],
  "items": [
   {
-   "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
-   "teaser": "Deribit’s $0.80 put was quoted 15 USDC higher per contract for another week of downside protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch …",
-   "link": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
-   "t": 1798056056,
+   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+   "teaser": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+   "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+   "t": 1798131662,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "SOL",
+     "id": "solana"
+    },
+    {
+     "sym": "XRP",
+     "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "Ripple brings forward XRP’s quantum security plans by a year",
+   "teaser": "Ripple and the XRP Ledger Foundation target a 2027 transition, while Bitwise, Franklin and Grayscale all name Coinbase Custody in fund disclosures. Read the full story on CryptoSlate Understand the …",
+   "link": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
+   "t": 1798106458,
    "sources": [
     {
      "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/"
+     "link": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/"
     }
    ],
    "coins": [
@@ -26,6 +48,23 @@
      "id": "ripple"
     }
    ]
+  },
+  {
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "teaser": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1798075706,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/"
+    }
+   ],
+   "coins": []
   },
   {
    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
@@ -81,45 +120,6 @@
     {
      "sym": "XRP",
      "id": "ripple"
-    }
-   ]
-  },
-  {
-   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-   "teaser": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-   "t": 1797987318,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "coins": []
-  },
-  {
-   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-   "teaser": "Zcash rallied",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-   "t": 1797974707,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
     }
    ]
   }
