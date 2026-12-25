@@ -1,5 +1,5 @@
 {
- "updated": 1798206360,
+ "updated": 1798228196,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,14 +10,14 @@
  ],
  "items": [
   {
-   "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
-   "teaser": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate Understand the …",
-   "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
-   "t": 1798205413,
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "teaser": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+   "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "t": 1798225262,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/"
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
     }
    ],
    "coins": [
@@ -28,24 +28,38 @@
    ]
   },
   {
-   "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-   "teaser": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
-   "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-   "t": 1798201800,
+   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+   "teaser": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.",
+   "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+   "t": 1798218000,
    "sources": [
     {
      "name": "CoinDesk",
-     "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
+     "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
     }
    ],
    "coins": [
     {
      "sym": "BTC",
      "id": "bitcoin"
-    },
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin: The Fed Stole Christmas",
+   "teaser": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole …",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+   "t": 1798207205,
+   "sources": [
     {
-     "sym": "ETH",
-     "id": "ethereum"
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
     }
    ]
   },
@@ -102,6 +116,10 @@
     {
      "name": "Cointelegraph",
      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/"
     }
    ],
    "coins": [
