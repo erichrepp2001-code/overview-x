@@ -1,5 +1,5 @@
 {
- "updated": 1798178348,
+ "updated": 1798206360,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,14 +10,14 @@
  ],
  "items": [
   {
-   "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
-   "teaser": "A six-asset study found the same median rise in 12-hour volatility on Fridays with larger and smaller shares of gamma expiring. Read the full story on CryptoSlate Understand the crypto stories that …",
-   "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
-   "t": 1798156254,
+   "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+   "teaser": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate Understand the …",
+   "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+   "t": 1798205413,
    "sources": [
     {
      "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/"
+     "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/"
     }
    ],
    "coins": [
@@ -28,17 +28,21 @@
    ]
   },
   {
-   "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-   "teaser": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini. Read the full story on CryptoSlate Understand …",
-   "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-   "t": 1798152048,
+   "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+   "teaser": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
+   "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+   "t": 1798201800,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
     }
    ],
    "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    },
     {
      "sym": "ETH",
      "id": "ethereum"
@@ -46,20 +50,20 @@
    ]
   },
   {
-   "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
-   "teaser": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact. Read the full story on CryptoSlate Understand the crypto stories …",
-   "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-   "t": 1798147814,
+   "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+   "teaser": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year.",
+   "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+   "t": 1798198200,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
     }
    ],
    "coins": [
     {
-     "sym": "BTC",
-     "id": "bitcoin"
+     "sym": "XRP",
+     "id": "ripple"
     }
    ]
   },
@@ -86,21 +90,26 @@
    ]
   },
   {
-   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-   "teaser": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1798075706,
+   "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+   "teaser": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
+   "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+   "t": 1798129560,
    "sources": [
     {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
     },
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/"
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "coins": []
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
   }
  ]
 }
