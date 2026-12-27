@@ -1,5 +1,5 @@
 {
- "updated": 1798377357,
+ "updated": 1798397543,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,24 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "The West is building walls. Build your plan B first",
+   "teaser": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1798380000,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
   {
    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "teaser": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
