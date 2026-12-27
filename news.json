@@ -1,5 +1,5 @@
 {
- "updated": 1798350274,
+ "updated": 1798377357,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,42 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "teaser": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1798372800,
+   "sources": [
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
+   "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
+   "teaser": "IBIT reported an $18.52 million loss on expense sales through September, yet an investor with a lower cost basis could realize a gain. Read the full story on CryptoSlate Understand the crypto stories …",
+   "link": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
+   "t": 1798369458,
+   "sources": [
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
   {
    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
    "teaser": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price.",
@@ -36,60 +72,6 @@
     {
      "name": "Decrypt",
      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "XRP",
-     "id": "ripple"
-    }
-   ]
-  },
-  {
-   "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
-   "teaser": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to …",
-   "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
-   "t": 1798302655,
-   "sources": [
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "SOL",
-     "id": "solana"
-    }
-   ]
-  },
-  {
-   "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
-   "teaser": "Crypto's ten biggest token-buyback programs spent $1.17 billion in 2026, yet six of their tokens declined in value. Hyperliquid led with $643 million in repurchases, followed by memecoin launchpad …",
-   "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
-   "t": 1798297604,
-   "sources": [
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-   "teaser": "Voting rules put Jan. 1 beyond reach, but a later change could still affect any escrow awaiting completion. Read the full story on CryptoSlate Understand the crypto stories that matter and what to …",
-   "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
-   "t": 1798236012,
-   "sources": [
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
     }
    ],
    "coins": [
