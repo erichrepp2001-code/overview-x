@@ -1,5 +1,5 @@
 {
- "updated": 1798415604,
+ "updated": 1798439461,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,14 +10,32 @@
  ],
  "items": [
   {
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "teaser": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "t": 1798406435,
+   "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+   "teaser": "Years of big XRP rallies have all run into the same old wall on the annual price chart.",
+   "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+   "t": 1798435888,
    "sources": [
     {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "XRP",
+     "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+   "teaser": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s …",
+   "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+   "t": 1798434530,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
     }
    ],
    "coins": [
@@ -28,32 +46,14 @@
    ]
   },
   {
-   "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
-   "teaser": "Nine of the 10 gained in dollars, and seven finished ahead of Bitcoin over the two weeks ending Dec. 25. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch …",
-   "link": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
-   "t": 1798401856,
+   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "teaser": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens …",
+   "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+   "t": 1798430665,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-   "teaser": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-   "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-   "t": 1798397959,
-   "sources": [
-    {
-     "name": "The Block",
-     "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
     }
    ],
    "coins": [
@@ -62,44 +62,26 @@
      "id": "bitcoin"
     },
     {
-     "sym": "ETH",
-     "id": "ethereum"
+     "sym": "XRP",
+     "id": "ripple"
     }
    ]
   },
   {
-   "title": "The West is building walls. Build your plan B first",
-   "teaser": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1798380000,
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "teaser": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1798428504,
    "sources": [
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "coins": [
     {
      "sym": "BTC",
      "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-   "teaser": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-   "t": 1798304463,
-   "sources": [
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "XRP",
-     "id": "ripple"
     }
    ]
   }
