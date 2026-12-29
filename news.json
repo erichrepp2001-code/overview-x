@@ -1,5 +1,5 @@
 {
- "updated": 1798513031,
+ "updated": 1798547535,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -10,17 +10,51 @@
  ],
  "items": [
   {
-   "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
-   "teaser": "Bitwise accounted for 99.1% of the five funds’ Christmas week gain, and existing XRP could have supplied the increase. Read the full story on CryptoSlate Understand the crypto stories that matter and …",
-   "link": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
-   "t": 1798495216,
+   "title": "Crypto’s biggest market winners and losers of 2026",
+   "teaser": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+   "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1798542000,
    "sources": [
     {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/"
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    },
+    {
+     "sym": "XRP",
+     "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+   "teaser": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more …",
+   "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+   "t": 1798521002,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    },
+    {
+     "sym": "ETH",
+     "id": "ethereum"
+    },
+    {
+     "sym": "SOL",
+     "id": "solana"
+    },
     {
      "sym": "XRP",
      "id": "ripple"
@@ -44,10 +78,6 @@
     {
      "name": "Bitcoin Magazine",
      "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases"
-    },
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
     }
    ],
    "coins": [
@@ -167,28 +197,6 @@
     {
      "sym": "BTC",
      "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-   "teaser": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens …",
-   "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-   "t": 1798430665,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    },
-    {
-     "sym": "XRP",
-     "id": "ripple"
     }
    ]
   }
