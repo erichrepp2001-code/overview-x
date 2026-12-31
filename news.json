@@ -1,14 +1,53 @@
 {
- "updated": 1798739652,
+ "updated": 1798760182,
  "feeds": [
   "CoinDesk",
   "The Block",
   "Cointelegraph",
-  "Decrypt",
   "Bitcoin Magazine",
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
+   "teaser": "Bithumb recorded just 1,541 XRP sold at that price while Upbit showed more available to sellers after eight trades. Read the full story on CryptoSlate Understand the crypto stories that matter and …",
+   "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
+   "t": 1798742741,
+   "sources": [
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "XRP",
+     "id": "ripple"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+   "teaser": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes …",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+   "t": 1798670185,
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+    },
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
   {
    "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
    "teaser": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
@@ -54,6 +93,23 @@
    ]
   },
   {
+   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+   "teaser": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+   "t": 1798658030,
+   "sources": [
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": []
+  },
+  {
    "title": "New York says new stablecoin regime meets GENIUS Act standards",
    "teaser": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.",
    "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
@@ -73,28 +129,6 @@
     }
    ],
    "coins": []
-  },
-  {
-   "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-   "teaser": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.",
-   "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-   "t": 1798643500,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
-    },
-    {
-     "name": "Decrypt",
-     "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "SOL",
-     "id": "solana"
-    }
-   ]
   },
   {
    "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
@@ -165,45 +199,6 @@
      "id": "bitcoin"
     }
    ]
-  },
-  {
-   "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-   "teaser": "A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger.",
-   "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-   "t": 1798622282,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "XRP",
-     "id": "ripple"
-    }
-   ]
-  },
-  {
-   "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-   "teaser": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.",
-   "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-   "t": 1798616657,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu"
-    }
-   ],
-   "coins": []
   }
  ]
 }
