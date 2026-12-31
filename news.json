@@ -1,5 +1,5 @@
 {
- "updated": 1798659048,
+ "updated": 1798678965,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,49 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+   "teaser": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
+   "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+   "t": 1798666983,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
+  {
+   "title": "New York says new stablecoin regime meets GENIUS Act standards",
+   "teaser": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.",
+   "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+   "t": 1798649275,
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
+    },
+    {
+     "name": "The Block",
+     "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+    },
+    {
+     "name": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "coins": []
+  },
   {
    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
    "teaser": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.",
@@ -92,38 +135,16 @@
     {
      "name": "Cointelegraph",
      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/"
     }
    ],
    "coins": [
     {
      "sym": "BTC",
      "id": "bitcoin"
-    }
-   ]
-  },
-  {
-   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-   "teaser": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
-   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1798624866,
-   "sources": [
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "ETH",
-     "id": "ethereum"
-    },
-    {
-     "sym": "TAO",
-     "id": "bittensor"
     }
    ]
   },
@@ -144,27 +165,6 @@
      "id": "ripple"
     }
    ]
-  },
-  {
-   "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-   "teaser": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.",
-   "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-   "t": 1798616657,
-   "sources": [
-    {
-     "name": "CoinDesk",
-     "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
-    },
-    {
-     "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "link": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu"
-    }
-   ],
-   "coins": []
   },
   {
    "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
@@ -217,18 +217,9 @@
     {
      "name": "Bitcoin Magazine",
      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase"
-    },
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/"
     }
    ],
-   "coins": [
-    {
-     "sym": "BTC",
-     "id": "bitcoin"
-    }
-   ]
+   "coins": []
   }
  ]
 }
