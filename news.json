@@ -1,5 +1,5 @@
 {
- "updated": 1798821685,
+ "updated": 1798846618,
  "feeds": [
   "CoinDesk",
   "The Block",
@@ -9,6 +9,24 @@
   "CryptoSlate"
  ],
  "items": [
+  {
+   "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+   "teaser": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto stories that matter …",
+   "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+   "t": 1798824603,
+   "sources": [
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/"
+    }
+   ],
+   "coins": [
+    {
+     "sym": "BTC",
+     "id": "bitcoin"
+    }
+   ]
+  },
   {
    "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
    "teaser": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million in potential annual …",
@@ -46,32 +64,18 @@
    ]
   },
   {
-   "title": "The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money",
-   "teaser": "Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone. Read the full story on CryptoSlate Understand the …",
-   "link": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/",
-   "t": 1798813806,
-   "sources": [
-    {
-     "name": "CryptoSlate",
-     "link": "https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/"
-    }
-   ],
-   "coins": [
-    {
-     "sym": "ETH",
-     "id": "ethereum"
-    }
-   ]
-  },
-  {
-   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-   "teaser": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "t": 1798810383,
+   "title": "Where crypto’s biggest predictions went wrong in 2026",
+   "teaser": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+   "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1798806623,
    "sources": [
     {
      "name": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "CryptoSlate",
+     "link": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/"
     }
    ],
    "coins": [
